@@ -68,6 +68,22 @@ export default function Article() {
           <p>Fazer esses calculos manualmente toda semana e tedioso e propenso a erros. Use nossa <a href="/calculadora-horas">calculadora de horas trabalhadas</a> para automatizar o processo. Basta inserir os horarios de entrada, saida e almoco, e a ferramenta calcula o total em horas:minutos e horas decimais instantaneamente. Funciona no celular e no computador, sem necessidade de instalar nada.</p>
         </div>
         <MultiAd slot="1982393284" />
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://saude-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              SaudeFacil <span className="text-gray-400">- Calculadoras de saude</span>
+            </a>
+            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              DataFacil <span className="text-gray-400">- Calculadoras de datas</span>
+            </a>
+            <a href="https://nota-facil-6q5.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              NotaFacil <span className="text-gray-400">- Calculadoras academicas</span>
+            </a>
+          </div>
+        </div>
       </article>
     </>
   )

@@ -70,6 +70,22 @@ export default function Article() {
           <p>Funciona em qualquer dispositivo, e totalmente gratuito e nao exige cadastro. Experimente para o seu proximo evento e sinta a diferenca que a visualizacao do tempo faz na sua motivacao.</p>
         </div>
         <MultiAd slot="1982393284" />
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://saude-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              SaudeFacil <span className="text-gray-400">- Calculadoras de saude</span>
+            </a>
+            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              DataFacil <span className="text-gray-400">- Calculadoras de datas</span>
+            </a>
+            <a href="https://nota-facil-6q5.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              NotaFacil <span className="text-gray-400">- Calculadoras academicas</span>
+            </a>
+          </div>
+        </div>
       </article>
     </>
   )
