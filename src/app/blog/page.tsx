@@ -5,7 +5,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: 'Blog - Timer Facil | Dicas de Produtividade e Gestao de Tempo',
   description: 'Artigos sobre produtividade, tecnica Pomodoro, gestao de tempo, trabalho remoto e ferramentas online gratuitas para otimizar seu dia.',
-  alternates: { canonical: 'https://timerfacil.com.br/blog' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/blog' },
 }
 
 const articles = [

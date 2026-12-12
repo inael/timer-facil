@@ -3,7 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs'
 export const metadata = {
   title: 'Termos de Uso - Timer Facil',
   description: 'Termos de uso do TimerFacil. Condicoes para utilizacao das ferramentas online gratuitas.',
-  alternates: { canonical: 'https://timerfacil.com.br/termos' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/termos' },
 }
 
 export default function Termos() {
@@ -53,7 +53,7 @@ export default function Termos() {
         <p>Estes termos sao regidos pela legislacao brasileira. Qualquer disputa sera resolvida no foro da comarca de Sao Paulo, SP.</p>
 
         <h2>9. Contato</h2>
-        <p>Duvidas sobre estes termos: <strong>contato@timerfacil.com.br</strong>.</p>
+        <p>Duvidas sobre estes termos: <strong>contato@timer.itbooster.com.br</strong>.</p>
       </div>
     </div>
   )

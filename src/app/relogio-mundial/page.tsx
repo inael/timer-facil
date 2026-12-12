@@ -52,7 +52,7 @@ export default function RelogioMundial() {
 
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'WebApplication',
-    name: 'Relogio Mundial Online', url: 'https://timerfacil.com.br/relogio-mundial',
+    name: 'Relogio Mundial Online', url: 'https://timer.itbooster.com.br/relogio-mundial',
     applicationCategory: 'UtilityApplication', operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
   }

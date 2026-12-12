@@ -47,7 +47,7 @@ export default function Cronometro() {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: 'Cronometro Online Gratis',
-    url: 'https://timerfacil.com.br/cronometro',
+    url: 'https://timer.itbooster.com.br/cronometro',
     applicationCategory: 'UtilityApplication',
     operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },

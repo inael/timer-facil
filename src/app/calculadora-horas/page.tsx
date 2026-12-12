@@ -40,7 +40,7 @@ export default function CalculadoraHoras() {
 
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'WebApplication',
-    name: 'Calculadora de Horas Trabalhadas Online', url: 'https://timerfacil.com.br/calculadora-horas',
+    name: 'Calculadora de Horas Trabalhadas Online', url: 'https://timer.itbooster.com.br/calculadora-horas',
     applicationCategory: 'UtilityApplication', operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
   }

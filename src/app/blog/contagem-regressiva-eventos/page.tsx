@@ -4,7 +4,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: 'Contagem Regressiva para Eventos: Expectativa e Engajamento - Timer Facil',
   description: 'Use contagens regressivas para criar urgencia, engajar sua audiencia e organizar eventos de forma mais eficiente.',
-  alternates: { canonical: 'https://timerfacil.com.br/blog/contagem-regressiva-eventos' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/blog/contagem-regressiva-eventos' },
 }
 
 export default function Article() {

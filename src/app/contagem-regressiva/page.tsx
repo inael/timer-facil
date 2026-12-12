@@ -35,7 +35,7 @@ export default function ContagemRegressiva() {
 
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'WebApplication',
-    name: 'Contagem Regressiva Online Gratis', url: 'https://timerfacil.com.br/contagem-regressiva',
+    name: 'Contagem Regressiva Online Gratis', url: 'https://timer.itbooster.com.br/contagem-regressiva',
     applicationCategory: 'UtilityApplication', operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
   }

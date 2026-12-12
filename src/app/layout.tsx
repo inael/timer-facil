@@ -10,7 +10,7 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://timerfacil.com.br'),
+  metadataBase: new URL('https://timer.itbooster.com.br'),
   title: {
     default: 'TimerFacil - Cronometro, Timer e Relogio Online Gratis',
     template: '%s | TimerFacil',
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     description: 'Ferramentas de tempo online gratuitas e sem cadastro.',
   },
   alternates: {
-    canonical: 'https://timerfacil.com.br',
-    languages: { 'pt-BR': 'https://timerfacil.com.br' },
+    canonical: 'https://timer.itbooster.com.br',
+    languages: { 'pt-BR': 'https://timer.itbooster.com.br' },
   },
   other: {
     'apple-mobile-web-app-capable': 'yes',
@@ -46,7 +46,7 @@ const organizationJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'TimerFacil',
-  url: 'https://timerfacil.com.br',
+  url: 'https://timer.itbooster.com.br',
   description: 'Ferramentas de tempo online gratuitas',
 }
 

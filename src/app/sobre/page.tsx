@@ -3,7 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs'
 export const metadata = {
   title: 'Sobre - Timer Facil | Ferramentas de Tempo Online Gratuitas',
   description: 'Conheca o TimerFacil: ferramentas de tempo online e gratuitas feitas no Brasil. Cronometro, Pomodoro, alarme, contagem regressiva e mais.',
-  alternates: { canonical: 'https://timerfacil.com.br/sobre' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/sobre' },
 }
 
 export default function Sobre() {
@@ -31,7 +31,7 @@ export default function Sobre() {
         <p>Nenhum dado pessoal e coletado. Todas as ferramentas processam informacoes localmente no seu dispositivo. Nao usamos cookies de rastreamento alem dos necessarios para exibicao de anuncios (Google AdSense). Leia nossa <a href="/privacidade">politica de privacidade completa</a>.</p>
 
         <h2>Contato</h2>
-        <p>Sugestoes, duvidas ou reportar problemas: envie um email para <strong>contato@timerfacil.com.br</strong>.</p>
+        <p>Sugestoes, duvidas ou reportar problemas: envie um email para <strong>contato@timer.itbooster.com.br</strong>.</p>
 
         <h2>Feito no Brasil</h2>
         <p>O TimerFacil e desenvolvido no Brasil com carinho. Fazemos parte de uma rede de ferramentas online gratuitas que inclui calculadoras, conversores, geradores e muito mais.</p>

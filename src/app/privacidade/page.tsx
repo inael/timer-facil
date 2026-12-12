@@ -3,7 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs'
 export const metadata = {
   title: 'Politica de Privacidade - Timer Facil',
   description: 'Politica de privacidade do TimerFacil. Saiba como tratamos seus dados de acordo com a LGPD.',
-  alternates: { canonical: 'https://timerfacil.com.br/privacidade' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/privacidade' },
 }
 
 export default function Privacidade() {
@@ -54,7 +54,7 @@ export default function Privacidade() {
         <p>Podemos atualizar esta politica periodicamente. Alteracoes significativas serao comunicadas nesta pagina com a data de atualizacao.</p>
 
         <h2>9. Contato</h2>
-        <p>Para duvidas sobre privacidade, entre em contato: <strong>contato@timerfacil.com.br</strong>.</p>
+        <p>Para duvidas sobre privacidade, entre em contato: <strong>contato@timer.itbooster.com.br</strong>.</p>
       </div>
     </div>
   )

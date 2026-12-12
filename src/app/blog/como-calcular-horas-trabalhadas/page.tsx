@@ -4,7 +4,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: 'Como Calcular Horas Trabalhadas: Guia Pratico para Freelancers - Timer Facil',
   description: 'Aprenda a calcular horas trabalhadas corretamente. Horas extras, banco de horas, conversao decimal e dicas para freelancers e CLT.',
-  alternates: { canonical: 'https://timerfacil.com.br/blog/como-calcular-horas-trabalhadas' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/blog/como-calcular-horas-trabalhadas' },
 }
 
 export default function Article() {

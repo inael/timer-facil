@@ -4,7 +4,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: '10 Ferramentas Online Gratuitas para Gestao de Tempo em 2027 - Timer Facil',
   description: 'As melhores ferramentas online e gratuitas para gestao de tempo, produtividade e organizacao pessoal e profissional.',
-  alternates: { canonical: 'https://timerfacil.com.br/blog/gestao-de-tempo-ferramentas-online' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/blog/gestao-de-tempo-ferramentas-online' },
 }
 
 export default function Article() {

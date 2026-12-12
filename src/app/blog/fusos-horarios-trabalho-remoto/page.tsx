@@ -4,7 +4,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: 'Fusos Horarios e Trabalho Remoto: Como Gerenciar Equipes Globais - Timer Facil',
   description: 'Dicas praticas para coordenar reunioes e projetos com equipes distribuidas em diferentes fusos horarios ao redor do mundo.',
-  alternates: { canonical: 'https://timerfacil.com.br/blog/fusos-horarios-trabalho-remoto' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/blog/fusos-horarios-trabalho-remoto' },
 }
 
 export default function Article() {

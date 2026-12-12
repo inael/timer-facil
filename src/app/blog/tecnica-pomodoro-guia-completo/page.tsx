@@ -4,7 +4,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: 'Tecnica Pomodoro: Guia Completo para Iniciantes - Timer Facil',
   description: 'Aprenda a usar a tecnica Pomodoro para aumentar sua produtividade. Guia passo a passo com dicas praticas, variações e erros comuns.',
-  alternates: { canonical: 'https://timerfacil.com.br/blog/tecnica-pomodoro-guia-completo' },
+  alternates: { canonical: 'https://timer.itbooster.com.br/blog/tecnica-pomodoro-guia-completo' },
 }
 
 export default function Article() {

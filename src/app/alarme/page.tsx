@@ -72,7 +72,7 @@ export default function Alarme() {
 
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'WebApplication',
-    name: 'Alarme Online Gratis', url: 'https://timerfacil.com.br/alarme',
+    name: 'Alarme Online Gratis', url: 'https://timer.itbooster.com.br/alarme',
     applicationCategory: 'UtilityApplication', operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
   }

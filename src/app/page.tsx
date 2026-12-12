@@ -32,7 +32,7 @@ const webAppJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'TimerFacil',
-  url: 'https://timerfacil.com.br',
+  url: 'https://timer.itbooster.com.br',
   applicationCategory: 'UtilityApplication',
   operatingSystem: 'Web',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
