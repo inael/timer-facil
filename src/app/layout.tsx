@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#0ea5e9',
+  themeColor: '#ea580c',
 }
 
 export const metadata: Metadata = {
