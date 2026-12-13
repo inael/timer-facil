@@ -20,7 +20,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 glass-header border-b border-gray-100">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-500 to-pink-600 flex items-center justify-center shadow-lg shadow-rose-500/20">
+          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center shadow-lg shadow-orange-600/20">
             <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
               <circle cx="12" cy="12" r="10" />
               <path strokeLinecap="round" d="M12 6v6l4 2" />
@@ -34,7 +34,7 @@ export default function Header() {
               {t.name}
             </Link>
           ))}
-          <Link href="/cronometro" className="ml-2 px-4 py-2 rounded-lg bg-gradient-to-r from-rose-500 to-pink-600 text-white text-sm font-medium hover:shadow-lg hover:shadow-rose-500/25 hover:-translate-y-0.5 transition-all">
+          <Link href="/cronometro" className="ml-2 px-4 py-2 rounded-lg bg-gradient-to-r from-orange-500 to-amber-600 text-white text-sm font-medium hover:shadow-lg hover:shadow-orange-600/25 hover:-translate-y-0.5 transition-all">
             Usar Agora
           </Link>
         </nav>
@@ -51,7 +51,7 @@ export default function Header() {
               {t.name}
             </Link>
           ))}
-          <Link href="/cronometro" onClick={() => setOpen(false)} className="block mt-2 text-center px-4 py-2.5 rounded-lg bg-gradient-to-r from-rose-500 to-pink-600 text-white text-sm font-medium">
+          <Link href="/cronometro" onClick={() => setOpen(false)} className="block mt-2 text-center px-4 py-2.5 rounded-lg bg-gradient-to-r from-orange-500 to-amber-600 text-white text-sm font-medium">
             Usar Agora
           </Link>
         </nav>
