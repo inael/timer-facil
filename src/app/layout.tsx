@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   },
   description: 'Cronometro online, timer Pomodoro, contagem regressiva, relogio mundial, alarme e calculadora de horas. 100% gratis, sem cadastro, direto no navegador.',
   keywords: ['cronometro online', 'timer pomodoro', 'contagem regressiva', 'relogio mundial', 'alarme online', 'calculadora de horas', 'timer online gratis'],
+  icons: { icon: '/favicon.svg' },
   authors: [{ name: 'TimerFacil' }],
   robots: 'index, follow, max-image-preview:large, max-snippet:-1',
   openGraph: {
